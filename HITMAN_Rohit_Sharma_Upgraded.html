@@ -1,0 +1,248 @@
+<html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>HITMAN — Rohit Sharma Universe</title> <style> /* ========================================================= HITMAN — ROHIT SHARMA FAN UNIVERSE Single-file HTML project HTML + CSS + JavaScript ========================================================= */ *{ box-sizing:border-box; margin:0; padding:0; scroll-behavior:smooth; } :root{ --bg:#020712; --bg2:#071a2d; --card:rgba(9,27,46,.82); --blue:#00bfff; --cyan:#74e7ff; --gold:#ffd166; --red:#ff4d5a; --green:#38e68b; --text:#f5fbff; --muted:#a9c1d0; } body{ font-family:Arial,Helvetica,sans-serif; color:var(--text); background: radial-gradient(circle at 50% -10%,#164c7c 0,transparent 35%), linear-gradient(180deg,#020712,#06182a 45%,#020711); min-height:100vh; overflow-x:hidden; } /* ================= BACKGROUND ================= */ #stars{ position:fixed; inset:0; z-index:-5; pointer-events:none; } .star{ position:absolute; width:2px; height:2px; border-radius:50%; background:white; opacity:.4; animation:twinkle 2s infinite alternate; } @keyframes twinkle{ from{opacity:.1;transform:scale(.7)} to{opacity:.9;transform:scale(1.5)} } /* ================= NAVBAR ================= */ nav{ position:sticky; top:0; z-index:100; display:flex; justify-content:center; gap:8px; flex-wrap:wrap; padding:12px; background:rgba(2,7,18,.85); backdrop-filter:blur(16px); border-bottom:1px solid rgba(0,191,255,.25); } nav a{ text-decoration:none; color:white; padding:9px 14px; border-radius:25px; font-weight:bold; font-size:14px; transition:.25s; } nav a:hover{ background:var(--blue); color:#00121d; transform:translateY(-2px); } /* ================= HERO ================= */ .hero{ min-height:88vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:50px 15px; } .hero h1{ font-size:clamp(60px,16vw,160px); font-weight:1000; letter-spacing:8px; background:linear-gradient(90deg,#fff,var(--cyan),#fff); -webkit-background-clip:text; color:transparent; animation:hitman 2s infinite alternate; } @keyframes hitman{ from{ transform:scale(1); filter:drop-shadow(0 0 8px var(--blue)); } to{ transform:scale(1.05); filter:drop-shadow(0 0 40px var(--blue)); } } .hero h2{ font-size:clamp(20px,4vw,34px); color:var(--cyan); margin:10px; } .hero p{ max-width:760px; color:var(--muted); line-height:1.8; } .heroBadge{ margin-top:25px; padding:12px 25px; border:1px solid var(--blue); border-radius:30px; box-shadow:0 0 30px rgba(0,191,255,.2); } /* ================= GENERAL ================= */ .container{ width:min(1150px,94%); margin:auto; } section{ padding:70px 0; } .title{ text-align:center; font-size:clamp(30px,6vw,48px); margin-bottom:35px; } .title span{ color:var(--blue); } .panel{ background:var(--card); border:1px solid rgba(255,255,255,.1); border-radius:25px; padding:28px; backdrop-filter:blur(12px); box-shadow:0 20px 50px rgba(0,0,0,.2); } button{ border:none; color:white; background:#126b9e; padding:13px 17px; border-radius:12px; font-weight:bold; cursor:pointer; transition:.2s; } button:hover{ background:#16a4e3; transform:translateY(-3px); } button:active{ transform:scale(.94); } /* ================= TROPHY ROOM ================= */ .trophyGrid{ display:grid; grid-template-columns:repeat(4,1fr); gap:18px; } .trophy{ text-align:center; padding:25px 15px; border-radius:20px; background:linear-gradient(145deg,#102f48,#061522); border:1px solid rgba(255,255,255,.1); cursor:pointer; transition:.3s; } .trophy:hover{ transform:translateY(-8px) rotateX(4deg); border-color:var(--gold); box-shadow:0 0 30px rgba(255,209,102,.15); } .trophyIcon{ font-size:65px; margin-bottom:15px; } .trophy h3{ color:var(--gold); margin-bottom:8px; } .trophy p{ color:var(--muted); line-height:1.5; } /* ================= TIMELINE ================= */ .timeline{ max-width:850px; margin:auto; border-left:3px solid var(--blue); padding-left:28px; } .event{ position:relative; margin-bottom:35px; } .event:before{ content:""; position:absolute; width:14px; height:14px; border-radius:50%; background:var(--blue); left:-37px; top:5px; box-shadow:0 0 18px var(--blue); } .event h3{ color:var(--gold); margin-bottom:7px; } .event p{ color:var(--muted); line-height:1.7; } /* ================= STATS ================= */ .statTabs{ display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin-bottom:25px; } .statTab{ background:#09233a; } .statTab.active{ background:var(--blue); color:#00121d; } .statContent{ display:grid; grid-template-columns:repeat(4,1fr); gap:15px; } .statBox{ text-align:center; padding:25px 10px; border-radius:18px; background:rgba(255,255,255,.06); } .statBox h3{ color:var(--cyan); font-size:15px; } .statBox strong{ display:block; font-size:32px; margin-top:10px; } /* ================= WORLD CUP ================= */ .challenge{ text-align:center; } .target{ font-size:55px; font-weight:1000; color:var(--gold); margin:15px; } .progress{ max-width:700px; height:22px; margin:20px auto; border-radius:20px; background:#06111c; overflow:hidden; border:1px solid rgba(255,255,255,.1); } .progressBar{ height:100%; width:0%; background:linear-gradient(90deg,#00a6ff,#64edff); transition:.5s; } .challengeButtons{ display:flex; justify-content:center; flex-wrap:wrap; gap:10px; } /* ================= HITMAN MOMENTS ================= */ .moments{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; } .moment{ background:var(--card); border-radius:20px; overflow:hidden; border:1px solid rgba(255,255,255,.1); transition:.3s; } .moment:hover{ transform:translateY(-7px); border-color:var(--blue); } .momentTop{ height:140px; display:flex; align-items:center; justify-content:center; font-size:65px; background: radial-gradient(circle,#124b72,#061322); } .momentBody{ padding:20px; } .momentBody h3{ color:var(--gold); margin-bottom:8px; } .momentBody p{ color:var(--muted); line-height:1.6; } /* ================= STADIUM ================= */ .stadium{ position:relative; height:330px; overflow:hidden; border-radius:50% 50% 20px 20px; border:3px solid #21844b; background: radial-gradient(ellipse at center,#218c4d,#07502b 65%,#022817); } .pitch{ position:absolute; width:38%; height:70px; left:31%; bottom:40px; border-radius:50%; background:#b48a58; } .pitch:before, .pitch:after{ content:""; position:absolute; width:5px; height:45px; background:white; top:12px; } .pitch:before{left:25%} .pitch:after{right:25%} .lightBeam{ position:absolute; width:180px; height:180px; border-radius:50%; background:rgba(255,255,255,.08); filter:blur(15px); animation:beam 3s infinite alternate; } .beam1{ left:8%; top:-50px; } .beam2{ right:8%; top:-50px; animation-delay:1s; } @keyframes beam{ from{opacity:.15} to{opacity:.8} } .crowd{ position:absolute; left:0; right:0; top:35px; text-align:center; font-size:25px; letter-spacing:8px; opacity:.6; } /* ================= RECORDS ================= */ .recordsGrid{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; } .record{ padding:25px; border-radius:20px; background:var(--card); border:1px solid rgba(255,255,255,.1); } .record h3{ color:var(--gold); } .record p{ color:var(--muted); margin-top:10px; line-height:1.6; } /* ================= JERSEY ================= */ .jerseyArea{ display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:center; } .jersey{ width:min(330px,90%); height:390px; margin:auto; position:relative; background:#1387bd; clip-path:polygon(20% 0,35% 8%,50% 13%,65% 8%,80% 0,100% 17%,85% 38%,82% 100%,18% 100%,15% 38%,0 17%); display:flex; flex-direction:column; align-items:center; justify-content:center; text-shadow:0 2px 5px #003; box-shadow:0 0 40px rgba(0,191,255,.25); } .jerseyNumber{ font-size:110px; font-weight:1000; } .jerseyName{ font-size:30px; font-weight:1000; letter-spacing:3px; } .customizer{ display:flex; flex-direction:column; gap:15px; } .customizer label{ color:var(--cyan); font-weight:bold; } .customizer input, .customizer select{ width:100%; padding:13px; border-radius:10px; border:none; outline:none; } /* ================= PLAYER CARD ================= */ .playerCardWrap{ display:flex; justify-content:center; } .playerCard{ width:min(390px,95%); min-height:520px; padding:25px; border-radius:25px; background: radial-gradient(circle at top,#1a5f8c,#061523 60%); border:2px solid var(--gold); box-shadow:0 0 45px rgba(255,209,102,.12); text-align:center; position:relative; overflow:hidden; } .playerCard:before{ content:"HITMAN"; position:absolute; font-size:70px; font-weight:1000; opacity:.04; transform:rotate(-30deg); left:-20px; top:200px; } .cardBadge{ display:inline-block; padding:7px 15px; border-radius:20px; background:rgba(255,209,102,.15); color:var(--gold); margin-bottom:20px; } .cardAvatar{ width:150px; height:150px; margin:auto; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:70px; background:linear-gradient(145deg,#159bd6,#063453); border:4px solid white; } .playerCard h2{ font-size:35px; margin:18px 0 5px; } .playerCard h4{ color:var(--cyan); } .cardStats{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:25px; } .cardStat{ padding:12px 5px; background:rgba(255,255,255,.07); border-radius:12px; } .cardStat strong{ display:block; font-size:22px; } /* ================= MODAL ================= */ .modal{ position:fixed; inset:0; display:none; align-items:center; justify-content:center; z-index:200; background:rgba(0,0,0,.75); padding:20px; } .modalBox{ width:min(550px,95%); background:#071b2d; border:1px solid var(--blue); border-radius:22px; padding:30px; text-align:center; } .modalBox h2{ color:var(--gold); margin-bottom:15px; } .modalBox p{ color:var(--muted); line-height:1.7; } .close{ margin-top:20px; } /* ================= EFFECTS ================= */ #effects{ position:fixed; inset:0; pointer-events:none; z-index:300; } .sixText{ position:absolute; font-size:70px; font-weight:1000; color:var(--gold); text-shadow:0 0 15px #ff7b00,0 0 45px red; animation:sixFly 2s forwards; } @keyframes sixFly{ 0%{ left:42%; bottom:15%; transform:scale(.2) rotate(-15deg); opacity:0; } 15%{ opacity:1; } 100%{ left:88%; bottom:85%; transform:scale(1.8) rotate(20deg); opacity:0; } } .flash{ position:fixed; inset:0; background:white; pointer-events:none; animation:flash .35s forwards; } @keyframes flash{ from{opacity:.65} to{opacity:0} } /* ================= FOOTER ================= */ footer{ text-align:center; padding:55px 15px; color:#7f9bab; border-top:1px solid rgba(255,255,255,.08); } 
+/* ================= CINEMATIC INTRO ================= */
+#cinematicIntro{
+  position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;overflow:hidden;
+  background:radial-gradient(circle at 50% 45%,#123f62 0,#020711 48%,#000 100%);
+  transition:opacity .9s,visibility .9s;
+}
+#cinematicIntro.hidden{opacity:0;visibility:hidden;pointer-events:none}
+.introLights{position:absolute;inset:-20%;background:
+ radial-gradient(ellipse at 15% 20%,rgba(0,191,255,.25),transparent 25%),
+ radial-gradient(ellipse at 85% 20%,rgba(0,191,255,.2),transparent 25%);
+ animation:introSweep 3s infinite alternate}
+@keyframes introSweep{from{transform:rotate(-5deg) scale(1)}to{transform:rotate(5deg) scale(1.15)}}
+.introSmall{font-size:12px;letter-spacing:5px;color:#74e7ff;opacity:.8;z-index:1}
+.introTitle{font-size:clamp(80px,18vw,190px);font-weight:1000;letter-spacing:12px;
+ background:linear-gradient(90deg,#fff,#74e7ff,#fff);-webkit-background-clip:text;color:transparent;
+ filter:drop-shadow(0 0 35px #00bfff);animation:introHit 1.8s ease-in-out infinite alternate;z-index:1}
+@keyframes introHit{to{transform:scale(1.05);filter:drop-shadow(0 0 75px #00bfff)}}
+.introSub{font-size:clamp(22px,4vw,40px);letter-spacing:8px;color:#ffd166;z-index:1}
+.enterBtn{margin-top:35px;padding:15px 28px;border:1px solid #74e7ff;background:#092d46;
+ box-shadow:0 0 25px rgba(0,191,255,.35);font-size:16px;z-index:1}
+.introSkip{margin-top:15px;color:#7f9bab;font-size:12px;cursor:pointer;z-index:1}
+
+/* ================= PHOTO ================= */
+.photoPanel{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;background:var(--card);
+ border:1px solid rgba(255,255,255,.1);border-radius:25px;padding:30px;overflow:hidden}
+.photoFrame{position:relative;min-height:470px;border-radius:22px;overflow:hidden;background:#061522;
+ border:2px solid var(--gold);display:flex;align-items:center;justify-content:center}
+.photoFrame img{width:100%;height:100%;min-height:470px;object-fit:cover;display:block}
+.photoGlow{position:absolute;inset:0;z-index:1;pointer-events:none;
+ background:linear-gradient(120deg,rgba(0,191,255,.15),transparent 45%,rgba(255,209,102,.18))}
+.photoCaption{position:absolute;bottom:0;left:0;right:0;padding:18px;color:white;font-weight:1000;
+ letter-spacing:3px;background:linear-gradient(transparent,rgba(0,0,0,.85));z-index:2}
+.photoFallback{display:none;position:absolute;inset:0;align-items:center;justify-content:center;flex-direction:column;
+ gap:10px;font-size:90px;color:#74e7ff}
+.photoFallback span{font-size:30px;font-weight:1000}.photoFallback small{font-size:12px;color:#a9c1d0}
+.photoInfo h3{font-size:45px;margin:15px 0;color:white}.photoInfo p{color:var(--muted);line-height:1.8}
+.spotlightBadge{display:inline-block;color:var(--gold);background:rgba(255,209,102,.12);padding:9px 14px;border-radius:20px}
+.spotlightFacts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:25px}
+.spotlightFacts div{padding:18px;text-align:center;border-radius:15px;background:rgba(255,255,255,.06)}
+.spotlightFacts strong{display:block;font-size:28px;color:var(--cyan)}.spotlightFacts span{font-size:12px;color:var(--muted)}
+
+/* ================= ANIMATED STATS ================= */
+.animatedStatsGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.animatedStat{text-align:center;padding:30px 10px;border-radius:20px;background:var(--card);
+ border:1px solid rgba(0,191,255,.18);box-shadow:0 0 25px rgba(0,191,255,.06)}
+.animatedStat .count{display:block;font-size:48px;font-weight:1000;color:var(--gold);text-shadow:0 0 20px rgba(255,209,102,.25)}
+.animatedStat small{color:var(--muted)}.statsNote{text-align:center;color:#708896;font-size:12px;margin-top:18px}
+
+/* ================= COMMENTARY ================= */
+.commentaryBox{max-width:750px;margin:25px auto 0;padding:18px 20px;border-left:4px solid var(--gold);
+ background:rgba(0,0,0,.22);border-radius:12px;text-align:left}
+.commentaryBox span{display:block;color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:2px;margin-bottom:7px}
+.commentaryBox strong{color:white;font-size:18px}
+
+/* ================= LEADERBOARD ================= */
+.leaderTop{display:flex;justify-content:space-between;gap:15px;align-items:center}
+.leaderTop h3{color:var(--gold)}.leaderTop p{color:var(--muted);margin-top:6px}
+.scoreEntry{display:flex;gap:10px;margin:22px 0}.scoreEntry input{flex:1;padding:13px;border-radius:10px;border:none;outline:none}
+.leaderRow{display:grid;grid-template-columns:60px 1fr 100px;gap:10px;align-items:center;padding:15px;
+ border-radius:12px;background:rgba(255,255,255,.05);margin:8px 0}
+.leaderRank{font-size:24px;color:var(--gold);font-weight:1000}.leaderName{font-weight:bold}.leaderScore{text-align:right;color:var(--cyan);font-weight:1000}
+.emptyBoard{text-align:center;color:var(--muted);padding:25px}
+
+@media(max-width:850px){
+ .photoPanel{grid-template-columns:1fr}.animatedStatsGrid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:550px){
+ .animatedStatsGrid{grid-template-columns:1fr}.leaderTop{flex-direction:column;align-items:stretch}.scoreEntry{flex-direction:column}
+}
+
+/* ================= RESPONSIVE ================= */ @media(max-width:850px){ .trophyGrid, .statContent{ grid-template-columns:repeat(2,1fr); } .moments, .recordsGrid{ grid-template-columns:1fr 1fr; } .jerseyArea{ grid-template-columns:1fr; } } @media(max-width:550px){ nav a{ font-size:12px; padding:8px 10px; } .trophyGrid, .statContent, .moments, .recordsGrid{ grid-template-columns:1fr; } .panel{ padding:20px; } .hero h1{ letter-spacing:3px; } .timeline{ padding-left:20px; } .event:before{ left:-29px; } .jersey{ height:340px; } } </style> </head> <body>
+<!-- CINEMATIC HITMAN INTRO -->
+<div id="cinematicIntro">
+  <div class="introLights"></div>
+  <div class="introSmall">THE LEGACY • THE LEADER • THE HITMAN</div>
+  <div class="introTitle">HITMAN</div>
+  <div class="introSub">ROHIT SHARMA</div>
+  <button class="enterBtn" onclick="enterUniverse()">ENTER THE UNIVERSE 🏏</button>
+  <div class="introSkip" onclick="enterUniverse()">Click to enter</div>
+</div>
+ <div id="stars"></div> <div id="effects"></div> <!-- ===================================================== NAVIGATION ===================================================== --> <nav> <a href="#home">🏠 Home</a> <a href="#trophies">🏆 Trophies</a> <a href="#timeline">📅 Career</a> <a href="#stats">📊 Stats</a> <a href="#worldcup">🌍 Challenge</a> <a href="#moments">🔥 Moments</a> <a href="#records">🥇 Records</a> <a href="#jersey">👕 Jersey</a> <a href="#playercard">🪪 Card</a><a href="#photo">📸 Hitman</a><a href="#leaderboard">🥇 Leaderboard</a> </nav> <!-- ===================================================== HERO ===================================================== --> <header class="hero" id="home"> <h1>HITMAN</h1> <h2>🏏 ROHIT SHARMA UNIVERSE 🏏</h2> <p> Welcome to an interactive fan-made experience celebrating Rohit Sharma's cricket journey, famous records, achievements, captaincy, memorable performances and extraordinary six-hitting. </p> <div class="heroBadge"> 🇮🇳 INDIAN CRICKET • HITMAN FAN ZONE </div> </header> <main class="container"> <!-- ===================================================== 3. TROPHY ROOM ===================================================== --> <section id="trophies"> <h2 class="title">🏆 HITMAN <span>Trophy Room</span></h2> <div class="trophyGrid"> <div class="trophy" onclick="openModal( '🏆 IPL TROPHIES', 'Rohit Sharma captained Mumbai Indians during multiple IPL title-winning seasons.' )"> <div class="trophyIcon">🏆</div> <h3>IPL Success</h3> <p>Tap to explore</p> </div> <div class="trophy" onclick="openModal( '🌍 WORLD CUP', 'Rohit has represented India in major ICC Cricket World Cup tournaments and produced important performances.' )"> <div class="trophyIcon">🌍</div> <h3>World Cups</h3> <p>Tap to explore</p> </div> <div class="trophy" onclick="openModal( '👑 CAPTAINCY', 'Rohit has led India and Mumbai Indians during important periods of his career.' )"> <div class="trophyIcon">👑</div> <h3>Leadership</h3> <p>Tap to explore</p> </div> <div class="trophy" onclick="openModal( '💯 RECORDS', 'Rohit is famous for his ODI double centuries and his extraordinary ODI score of 264.' )"> <div class="trophyIcon">💯</div> <h3>Records</h3> <p>Tap to explore</p> </div> </div> </section> <!-- ===================================================== 4. CAREER TIMELINE ===================================================== --> <section id="timeline"> <h2 class="title">📅 Career <span>Timeline</span></h2> <div class="timeline"> <div class="event"> <h3>1987 — Born</h3> <p> Rohit Gurunath Sharma was born on 30 April 1987 in Nagpur, Maharashtra. </p> </div> <div class="event"> <h3>2007 — International Career</h3> <p> Rohit entered India's international setup and began his journey at the highest level. </p> </div> <div class="event"> <h3>2013 — ODI Opening Role</h3> <p> His move into the ODI opening role became a major turning point in his career. </p> </div> <div class="event"> <h3>2013 — First ODI Double Century</h3> <p> Rohit scored his first ODI double century against Australia. </p> </div> <div class="event"> <h3>2014 — 264</h3> <p> He scored 264 against Sri Lanka, one of the most famous individual innings in ODI history. </p> </div> <div class="event"> <h3>2019 — World Cup</h3> <p> Rohit produced a remarkable series of performances during the 2019 Cricket World Cup. </p> </div> <div class="event"> <h3>Captaincy Era</h3> <p> He became India's captain during an important period of Indian international cricket. </p> </div> </div> </section> <!-- ===================================================== 5. STATISTICS DASHBOARD ===================================================== --> <section id="stats"> <h2 class="title">📊 Career <span>Statistics</span></h2> <div class="panel"> <div class="statTabs"> <button class="statTab active" onclick="showStats('odi',this)"> ODI </button> <button class="statTab" onclick="showStats('test',this)"> TEST </button> <button class="statTab" onclick="showStats('t20i',this)"> T20I </button> <button class="statTab" onclick="showStats('ipl',this)"> IPL </button> </div> <div class="statContent" id="statContent"></div> <p style="text-align:center;color:#819aa9;margin-top:25px"> Statistics shown here are selected career highlights. Verify current totals from an authoritative cricket source if you need live/up-to-date numbers. </p> </div> </section> <!-- ===================================================== 7. WORLD CUP CHALLENGE ===================================================== --> <section id="worldcup"> <h2 class="title">🌍 World Cup <span>Challenge</span></h2> <div class="panel challenge"> <h3>CHASE THE TARGET</h3> <div class="target"> Target: <span id="target">100</span> </div> <p style="color:#a9c1d0"> Score runs and try to reach the target! </p> <div class="progress"> <div class="progressBar" id="progressBar"></div> </div> <h2> Your Score: <span id="challengeScore">0</span> </h2> <br> <div class="challengeButtons"> <button onclick="challengeRun(1)">1</button> <button onclick="challengeRun(2)">2</button> <button onclick="challengeRun(4)">4 🏏</button> <button onclick="challengeRun(6)">6 💥</button> <button onclick="resetChallenge()">RESET</button> </div> <p id="challengeMessage" style="margin-top:20px;color:#74e7ff"> Begin your chase! </p>
+    <div class="commentaryBox">
+      <span>🎙️ LIVE COMMENTARY</span>
+      <strong id="commentary">Welcome to the crease, Hitman!</strong>
+    </div> </div> </section> <!-- ===================================================== 8. HITMAN MOMENTS ===================================================== --> <section id="moments"> <h2 class="title">🔥 Hitman <span>Moments</span></h2> <div class="moments"> <div class="moment"> <div class="momentTop">💥</div> <div class="momentBody"> <h3>264 vs Sri Lanka</h3> <p> Rohit's famous 264 remains one of the most memorable individual ODI innings. </p> </div> </div> <div class="moment"> <div class="momentTop">💯</div> <div class="momentBody"> <h3>ODI Double Centuries</h3> <p> He became the first player to record three ODI double centuries. </p> </div> </div> <div class="moment"> <div class="momentTop">🏏</div> <div class="momentBody"> <h3>Opening Mastery</h3> <p> His successful move to opening transformed his ODI career. </p> </div> </div> <div class="moment"> <div class="momentTop">👑</div> <div class="momentBody"> <h3>Leadership</h3> <p> He has led Mumbai Indians and India during major cricket campaigns. </p> </div> </div> <div class="moment"> <div class="momentTop">🔥</div> <div class="momentBody"> <h3>Six-Hitting</h3> <p> His effortless pull shots and huge sixes became a signature part of his batting. </p> </div> </div> <div class="moment"> <div class="momentTop">🇮🇳</div> <div class="momentBody"> <h3>India Career</h3> <p> A long international career across Test, ODI and T20I cricket. </p> </div> </div> </div> </section> <!-- ===================================================== 9. STADIUM ATMOSPHERE ===================================================== --> <section> <h2 class="title">🏟️ HITMAN <span>Stadium</span></h2> <div class="stadium"> <div class="lightBeam beam1"></div> <div class="lightBeam beam2"></div> <div class="crowd"> 👏 👏 🏏 👏 👏 🏏 👏 👏 </div> <div class="pitch"></div> </div> </section> <!-- ===================================================== 11. RECORD CHALLENGES ===================================================== --> <section id="records"> <h2 class="title">🥇 Record <span>Challenges</span></h2> <div class="recordsGrid"> <div class="record"> <h3>🎯 Challenge 1</h3> <p> Try to score 50 runs in the World Cup Challenge. </p> </div> <div class="record"> <h3>💯 Challenge 2</h3> <p> Reach 100 runs without resetting your score. </p> </div> <div class="record"> <h3>💥 Challenge 3</h3> <p> Hit 10 sixes in the interactive challenge. </p> </div> <div class="record"> <h3>🏏 Challenge 4</h3> <p> Score 264 runs — inspired by Rohit's famous ODI score. </p> </div> <div class="record"> <h3>🔥 Challenge 5</h3> <p> Get three consecutive sixes. </p> </div> <div class="record"> <h3>👑 Challenge 6</h3> <p> Become the HITMAN MASTER by completing every challenge. </p> </div> </div> </section> <!-- ===================================================== 13. JERSEY CUSTOMIZER ===================================================== --> <section id="jersey"> <h2 class="title">👕 Jersey <span>Customizer</span></h2> <div class="panel jerseyArea"> <div> <div class="jersey" id="jersey"> <div class="jerseyName" id="jerseyName"> ROHIT </div> <div class="jerseyNumber" id="jerseyNumber"> 45 </div> </div> </div> <div class="customizer"> <label>Player Name</label> <input id="nameInput" type="text" value="ROHIT" maxlength="12" oninput="updateJersey()" > <label>Jersey Number</label> <input id="numberInput" type="number" value="45" min="0" max="99" oninput="updateJersey()" > <label>Jersey Style</label> <select id="jerseyStyle" onchange="updateJersey()"> <option value="blue">India Blue</option> <option value="dark">Dark Hitman</option> <option value="gold">Golden Edition</option> <option value="red">Red Edition</option> </select> <button onclick="randomJersey()"> 🎲 RANDOMIZE </button> </div> </div> </section> 
+<!-- HITMAN PHOTO SECTION -->
+<section id="photo">
+  <h2 class="title">📸 <span>Hitman</span> Spotlight</h2>
+  <div class="photoPanel">
+    <div class="photoFrame">
+      <div class="photoGlow"></div>
+      <img id="hitmanPhoto"
+           src="hitman.png"
+           alt="Rohit Sharma"
+           onerror="this.style.display='none';document.getElementById('photoFallback').style.display='flex';">
+      <div id="photoFallback" class="photoFallback">
+        🏏
+        <span>ROHIT SHARMA</span>
+        <small>Add your preferred Rohit Sharma image URL in the HTML</small>
+      </div>
+      <div class="photoCaption">THE HITMAN • 45</div>
+    </div>
+    <div class="photoInfo">
+      <div class="spotlightBadge">⭐ HITMAN SPOTLIGHT</div>
+      <h3>Rohit Sharma</h3>
+      <p>A cinematic fan-zone spotlight for India's legendary batter and the face of this interactive universe.</p>
+      <div class="spotlightFacts">
+        <div><strong>45</strong><span>Jersey</span></div>
+        <div><strong>264</strong><span>ODI Best</span></div>
+        <div><strong>3</strong><span>ODI 200s</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ANIMATED CAREER STATS -->
+<section id="animatedStats">
+  <h2 class="title">📈 Career <span>Numbers</span></h2>
+  <div class="animatedStatsGrid">
+    <div class="animatedStat"><span class="count" data-target="260">0</span><small>ODI+ Matches*</small></div>
+    <div class="animatedStat"><span class="count" data-target="11000">0</span><small>ODI+ Runs*</small></div>
+    <div class="animatedStat"><span class="count" data-target="32">0</span><small>ODI Centuries*</small></div>
+    <div class="animatedStat"><span class="count" data-target="264">0</span><small>ODI Best</small></div>
+  </div>
+  <p class="statsNote">*Selected career-highlight figures based on the values used in this fan project; live totals may differ.</p>
+</section>
+
+<!-- LEADERBOARD -->
+<section id="leaderboard">
+  <h2 class="title">🥇 HITMAN <span>Leaderboard</span></h2>
+  <div class="panel leaderboardPanel">
+    <div class="leaderTop">
+      <div>
+        <h3>🏆 LOCAL HIGH SCORES</h3>
+        <p>Your best World Cup Challenge scores are saved in this browser.</p>
+      </div>
+      <button onclick="clearLeaderboard()">CLEAR SCORES</button>
+    </div>
+    <div class="scoreEntry">
+      <input id="leaderName" maxlength="12" placeholder="Enter your name" value="SWAYAM">
+      <button onclick="saveLeaderboardScore()">SAVE CURRENT SCORE</button>
+    </div>
+    <div id="leaderboardList"></div>
+  </div>
+</section>
+
+<!-- ===================================================== 14. PLAYER CARD ===================================================== --> <section id="playercard"> <h2 class="title">🪪 HITMAN <span>Player Card</span></h2> <div class="playerCardWrap"> <div class="playerCard"> <div class="cardBadge"> ⭐ LEGEND CARD </div> <div class="cardAvatar"> 🏏 </div> <h2>ROHIT SHARMA</h2> <h4>THE HITMAN • INDIA 🇮🇳</h4> <div class="cardStats"> <div class="cardStat"> <strong>45</strong> Number </div> <div class="cardStat"> <strong>264</strong> ODI Best </div> <div class="cardStat"> <strong>3</strong> ODI 200s </div> <div class="cardStat"> <strong>🏏</strong> Batter </div> <div class="cardStat"> <strong>👑</strong> Captain </div> <div class="cardStat"> <strong>💥</strong> Sixes </div> </div> </div> </div> </section> </main> <!-- ===================================================== MODAL ===================================================== --> <div class="modal" id="modal"> <div class="modalBox"> <h2 id="modalTitle"></h2> <p id="modalText"></p> <button class="close" onclick="closeModal()"> CLOSE </button> </div> </div> <!-- ===================================================== FOOTER ===================================================== --> <footer> 🏏 <b>HITMAN ROHIT SHARMA UNIVERSE</b> 🏏 <br><br> Fan-made interactive project • HTML + CSS + JavaScript <br><br> Statistics can change over time; this page is for entertainment and fan-project purposes. </footer> <script> /* ========================================================= BACKGROUND STARS ========================================================= */ const stars=document.getElementById("stars"); for(let i=0;i<120;i++){ const star=document.createElement("div"); star.className="star"; star.style.left=Math.random()*100+"%"; star.style.top=Math.random()*100+"%"; star.style.animationDelay= Math.random()*2+"s"; stars.appendChild(star); } /* ========================================================= STATISTICS TABS ========================================================= */ const stats={ odi:{ Matches:"260+", Runs:"11,000+", Centuries:"32", Best:"264" }, test:{ Matches:"60+", Runs:"4,000+", Centuries:"12+", Best:"212" }, t20i:{ Matches:"150+", Runs:"4,000+", Centuries:"5", Best:"118" }, ipl:{ Matches:"250+", Runs:"7,000+", Centuries:"2", Best:"118" } }; function showStats(type,button){ document .querySelectorAll(".statTab") .forEach(b=>b.classList.remove("active")); button.classList.add("active"); const data=stats[type]; const content=document.getElementById("statContent"); content.innerHTML=""; Object.entries(data).forEach(([key,value])=>{ const box=document.createElement("div"); box.className="statBox"; box.innerHTML=` <h3>${key}</h3> <strong>${value}</strong> `; content.appendChild(box); }); } showStats( "odi", document.querySelector(".statTab") ); /* ========================================================= MODAL ========================================================= */ function openModal(title,text){ document.getElementById("modalTitle") .textContent=title; document.getElementById("modalText") .textContent=text; document.getElementById("modal") .style.display="flex"; } function closeModal(){ document.getElementById("modal") .style.display="none"; } /* ========================================================= WORLD CUP CHALLENGE ========================================================= */ let challengeScore=0; const target=100; document.getElementById("target") .textContent=target; function challengeRun(value){ challengeScore+=value; if(challengeScore>target){ challengeScore=target; } document.getElementById("challengeScore") .textContent=challengeScore; const percentage= (challengeScore/target)*100; document.getElementById("progressBar") .style.width=percentage+"%"; if(value===6){ sixEffect(); } if(challengeScore>=target){ document.getElementById("challengeMessage") .textContent= "🏆 TARGET CHASED! HITMAN WINS! 👑"; celebration(); }else{ document.getElementById("challengeMessage") .textContent= "Keep batting! Target remaining: "+ (target-challengeScore); } } function resetChallenge(){ challengeScore=0; document.getElementById("challengeScore") .textContent="0"; document.getElementById("progressBar") .style.width="0%"; document.getElementById("challengeMessage") .textContent="Begin your chase!"; } /* ========================================================= SIX EFFECT ========================================================= */ function sixEffect(){ const effects= document.getElementById("effects"); const six= document.createElement("div"); six.className="sixText"; six.textContent="SIX! 💥"; effects.appendChild(six); const flash= document.createElement("div"); flash.className="flash"; effects.appendChild(flash); setTimeout(()=>{ six.remove(); flash.remove(); },2000); playSound(); } /* ========================================================= CELEBRATION ========================================================= */ function celebration(){ for(let i=0;i<15;i++){ setTimeout(()=>{ const effects= document.getElementById("effects"); const text= document.createElement("div"); text.className="sixText"; text.textContent= ["🏆","🔥","👑","🇮🇳","SIX!"][Math.floor(Math.random()*5)]; text.style.left= Math.random()*90+"%"; text.style.bottom= Math.random()*80+"%"; effects.appendChild(text); setTimeout(()=>{ text.remove(); },2000); },i*100); } } /* ========================================================= AUDIO ========================================================= */ function playSound(){ try{ const AudioContext= window.AudioContext || window.webkitAudioContext; const audio= new AudioContext(); const oscillator= audio.createOscillator(); const gain= audio.createGain(); oscillator.type="sine"; oscillator.frequency.setValueAtTime( 350, audio.currentTime ); oscillator.frequency.exponentialRampToValueAtTime( 1000, audio.currentTime+.4 ); gain.gain.setValueAtTime( .001, audio.currentTime ); gain.gain.exponentialRampToValueAtTime( .2, audio.currentTime+.03 ); gain.gain.exponentialRampToValueAtTime( .001, audio.currentTime+.5 ); oscillator.connect(gain); gain.connect(audio.destination); oscillator.start(); oscillator.stop( audio.currentTime+.5 ); }catch(error){ console.log("Audio unavailable"); } } /* ========================================================= JERSEY CUSTOMIZER ========================================================= */ function updateJersey(){ const name= document.getElementById("nameInput") .value .trim() .toUpperCase(); const number= document.getElementById("numberInput") .value; document.getElementById("jerseyName") .textContent=name || "PLAYER"; document.getElementById("jerseyNumber") .textContent=number || "0"; const style= document.getElementById("jerseyStyle") .value; const jersey= document.getElementById("jersey"); if(style==="blue"){ jersey.style.background= "linear-gradient(145deg,#168fc5,#075083)"; } if(style==="dark"){ jersey.style.background= "linear-gradient(145deg,#1d2730,#05080b)"; } if(style==="gold"){ jersey.style.background= "linear-gradient(145deg,#e5b72f,#9b6810)"; } if(style==="red"){ jersey.style.background= "linear-gradient(145deg,#dc3545,#751b27)"; } } function randomJersey(){ const names=[ "ROHIT", "HITMAN", "SWAYAM", "KING" ]; const numbers=[ 45, 18, 7, 10 ]; const styles=[ "blue", "dark", "gold", "red" ]; document.getElementById("nameInput") .value= names[Math.floor(Math.random()*names.length)]; document.getElementById("numberInput") .value= numbers[Math.floor(Math.random()*numbers.length)]; document.getElementById("jerseyStyle") .value= styles[Math.floor(Math.random()*styles.length)]; updateJersey(); } /* ========================================================= KEYBOARD SHORTCUTS ========================================================= */ document.addEventListener("keydown",function(event){ if(event.key==="6"){ sixEffect(); } if(event.key==="4"){ challengeRun(4); } if(event.key===" "){ event.preventDefault(); challengeRun(6); } }); /* ========================================================= INITIALIZE ========================================================= */ updateJersey(); 
+/* ================= CINEMATIC INTRO ================= */
+function enterUniverse(){
+  const intro=document.getElementById("cinematicIntro");
+  intro.classList.add("hidden");
+  try{localStorage.setItem("hitmanIntroSeen","1")}catch(e){}
+  playSound();
+}
+window.addEventListener("load",()=>{
+  try{
+    if(localStorage.getItem("hitmanIntroSeen")==="1"){
+      document.getElementById("cinematicIntro").classList.add("hidden");
+    }
+  }catch(e){}
+});
+
+/* ================= DYNAMIC COMMENTARY ================= */
+const commentaryLines={
+  1:["Quick single! Smart cricket from Hitman.","He takes one. Rotates the strike!","Just a single, keeping the chase alive."],
+  2:["Good running! They come back for two.","Two runs added to the chase!","Excellent placement — they take two."],
+  4:["FOUR! That's timed beautifully!","BOUNDARY! The crowd erupts!","What a shot! Four runs for the Hitman!"],
+  6:["SIX! ABSOLUTE HITMAN POWER! 💥","INTO THE STANDS! ROHIT MODE ACTIVATED! 🔥","WHAT A SIX! The stadium is rocking! 👑"]
+};
+function setCommentary(value){
+  const list=commentaryLines[value]||["The chase continues!"];
+  const text=list[Math.floor(Math.random()*list.length)];
+  const el=document.getElementById("commentary");
+  if(el){el.style.opacity=0;setTimeout(()=>{el.textContent=text;el.style.opacity=1},120)}
+}
+
+/* Patch challenge function to include commentary + leaderboard at target */
+const originalChallengeRun=challengeRun;
+challengeRun=function(value){
+  originalChallengeRun(value);
+  setCommentary(value);
+  if(challengeScore>=target){
+    saveLeaderboardScore(true);
+  }
+};
+
+/* ================= ANIMATED CAREER NUMBERS ================= */
+let statsAnimated=false;
+function animateCareerStats(){
+  if(statsAnimated)return;
+  statsAnimated=true;
+  document.querySelectorAll(".count").forEach(el=>{
+    const targetNum=Number(el.dataset.target);
+    const duration=1500; const start=performance.now();
+    function tick(now){
+      const progress=Math.min((now-start)/duration,1);
+      const eased=1-Math.pow(1-progress,3);
+      el.textContent=Math.floor(targetNum*eased).toLocaleString();
+      if(progress<1)requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  });
+}
+const statsObserver=new IntersectionObserver(entries=>{
+  if(entries[0].isIntersecting)animateCareerStats();
+},{threshold:.3});
+const statsSection=document.getElementById("animatedStats");
+if(statsSection)statsObserver.observe(statsSection);
+
+/* ================= LEADERBOARD ================= */
+function getLeaderboard(){
+  try{return JSON.parse(localStorage.getItem("hitmanLeaderboard")||"[]")}catch(e){return []}
+}
+function renderLeaderboard(){
+  const list=document.getElementById("leaderboardList"); if(!list)return;
+  const scores=getLeaderboard().sort((a,b)=>b.score-a.score).slice(0,10);
+  if(!scores.length){list.innerHTML='<div class="emptyBoard">No scores yet. Start the chase! 🏏</div>';return}
+  const medals=["🥇","🥈","🥉"];
+  list.innerHTML=scores.map((s,i)=>`
+    <div class="leaderRow">
+      <div class="leaderRank">${medals[i]||("#"+(i+1))}</div>
+      <div class="leaderName">${escapeHtml(s.name)}</div>
+      <div class="leaderScore">${s.score} RUNS</div>
+    </div>`).join("");
+}
+function escapeHtml(text){
+  return String(text).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]));
+}
+function saveLeaderboardScore(auto=false){
+  const name=(document.getElementById("leaderName")?.value||"PLAYER").trim().toUpperCase().slice(0,12)||"PLAYER";
+  if(!challengeScore && !auto){alert("Score some runs first! 🏏");return}
+  if(!challengeScore)return;
+  const scores=getLeaderboard();
+  scores.push({name,score:challengeScore,date:Date.now()});
+  scores.sort((a,b)=>b.score-a.score);
+  try{localStorage.setItem("hitmanLeaderboard",JSON.stringify(scores.slice(0,20)))}catch(e){}
+  renderLeaderboard();
+}
+function clearLeaderboard(){
+  if(confirm("Clear all local HITMAN scores?")){
+    localStorage.removeItem("hitmanLeaderboard");renderLeaderboard();
+  }
+}
+renderLeaderboard();
+
+</script> </body> </html>
